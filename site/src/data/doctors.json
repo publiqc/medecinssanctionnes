@@ -9743,22 +9743,31 @@
     "specialtyEn": "Obstetrics and Gynecology",
     "memberSince": 1975,
     "specialtyYear": 1980,
-    "statusText": "Inscrit - Actif (le droit d'exercer de ce membre est limité)",
+    "statusText": "Radié depuis le 2026-11-19",
     "sanctions": [
+      {
+        "type": "radiation",
+        "label": "RADIATION (2026-11-19)",
+        "date": "2026-11-19",
+        "active": true,
+        "durationText": "12 mois",
+        "endDate": "2027-11-19",
+        "endDerived": true,
+        "reason": "AVIS est donné, par les présentes, que le Dr Maan Malouf (permis 75141), exerçant la profession de médecin (obstétrique et gynécologie) à Greenfield Park (Québec), a plaidé coupable devant le conseil de discipline du Collège des médecins du Québec des infractions qui lui étaient reprochées :\n\n-D’avoir fait défaut et/ou négligé, à Greenfield Park, le ou vers le 18 février 2024, d’élaborer son diagnostic avec la plus grande attention et/ou de reconnaître la sévérité de la condition médicale de la patiente, au vu de sa situation clinique, et/ou d’entreprendre sans délai les mesures qui s’imposaient afin de stopper le saignement de sa patiente (chef 1).\n\n-D’avoir fait défaut et/ou négligé, à Greenfield Park, le ou vers le 18 février 2024, d’assurer le suivi médical requis par l’état de la patiente et/ou de lui porter secours et de lui fournir les meilleurs soins possibles, alors qu’il était vraisemblable de croire que sa condition était susceptible d’entraîner des conséquences graves à moins d’attention médicale immédiate (chef 2).\n\nLe 14 octobre 2026, le conseil de discipline a imposé au Dr Maan Malouf une radiation temporaire d’une période de 12 mois sur chacun des chefs 1 et 2 de la plainte. Ces périodes de radiation doivent être purgées concurremment.\n\nLe Dr Maan Malouf est donc radié du tableau de l’ordre pour une période de 12 mois à compter du 19 novembre 2026.\n\nDe plus, le Conseil a imposé une limitation interdisant au médecin d’exercer en milieu hospitalier et de pratiquer en obstétrique.\n\nLe présent avis est donné en vertu des articles 156 et 180 du Code des professions.\n\nLe 19 novembre 2026\nLinda Bélanger, Avocate\nSecrétaire du conseil de discipline"
+      },
       {
         "type": "limitation",
         "label": "LIMITATION D'EXERCICE (2026-10-19)",
         "date": "2026-10-19",
-        "active": true,
+        "active": false,
         "reason": "Le conseil de discipline a imposé une limitation interdisant au médecin d’exercer en milieu hospitalier et de pratiquer en obstétrique.\n\nLe 19 octobre 2026\nConseil de discipline"
       }
     ],
     "caseCount": 3,
     "rulingLinks": [],
     "deceased": false,
-    "primaryType": "limitation",
-    "statusKind": "restricted",
-    "formerlyStruckOff": true,
+    "primaryType": "radiation",
+    "statusKind": "radiated",
     "sanctionYears": [
       2026
     ],
@@ -9769,9 +9778,8 @@
       {
         "case": "24-2024-01207",
         "date": "2026-11-09",
-        "grounds": "Défaut ou néglige d'élaborer son diagnostic avec la plus grande attention / Défaut ou néglige d'assurer le suivi médical / Non-conformité dans la tenue du dossier médical",
+        "result": "Plainte accueillie",
         "precision": "Décision rectifiée sur culpabilité et sanction",
-        "precisionStatus": "sanction non exécutoire",
         "documentId": 520,
         "hasText": true,
         "publicationBan": true,
@@ -9802,6 +9810,10 @@
       }
     ],
     "notices": [
+      {
+        "type": "radiation",
+        "date": "2026-11-19"
+      },
       {
         "type": "limitation",
         "date": "2026-10-19"
@@ -11091,8 +11103,16 @@
     "specialtyEn": "Obstetrics and Gynecology",
     "memberSince": 1976,
     "specialtyYear": 1980,
-    "statusText": "Inscrit - Actif",
-    "sanctions": [],
+    "statusText": "Inscrit - Actif (le droit d'exercer de ce membre est limité)",
+    "sanctions": [
+      {
+        "type": "limitation",
+        "label": "LIMITATION D'EXERCICE (2026-11-18)",
+        "date": "2026-11-18",
+        "active": true,
+        "reason": "La médecin s’engage à cesser son exercice en établissement au plus tard le 31 décembre 2026.\n\nLe 18 novembre 2026"
+      }
+    ],
     "caseCount": 2,
     "rulingLinks": [
       {
@@ -11121,8 +11141,11 @@
       }
     ],
     "deceased": false,
-    "statusKind": "record",
-    "sanctionYears": [],
+    "primaryType": "limitation",
+    "statusKind": "restricted",
+    "sanctionYears": [
+      2026
+    ],
     "specialties": [
       "Obstétrique et gynécologie"
     ],
@@ -11135,6 +11158,12 @@
           "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-16-00937%20Janet%20Shinder_0___date",
           "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-16-00937%20&id=Shinder"
         ]
+      }
+    ],
+    "notices": [
+      {
+        "type": "limitation",
+        "date": "2026-11-18"
       }
     ]
   },
