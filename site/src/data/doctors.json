@@ -35517,13 +35517,13 @@
     "specialtyEn": "Obstetrics and Gynecology",
     "memberSince": 2011,
     "specialtyYear": 2016,
-    "statusText": "Inscrit - Actif (le droit d'exercer de ce membre est limité)",
+    "statusText": "Inscrit - Actif",
     "sanctions": [
       {
         "type": "limitation",
         "label": "LIMITATION D'EXERCICE (2026-06-25)",
         "date": "2026-06-25",
-        "active": true,
+        "active": false,
         "reason": "Ce médecin doit réussir un stage de perfectionnement avant de reprendre l’exercice en échographies obstétricales (T1, T2, T3), incluant la clarté nucale."
       }
     ],
@@ -35531,7 +35531,7 @@
     "rulingLinks": [],
     "deceased": false,
     "primaryType": "limitation",
-    "statusKind": "restricted",
+    "statusKind": "past",
     "sanctionYears": [
       2026
     ],
@@ -36846,6 +36846,81 @@
       {
         "type": "limitation",
         "date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "number": "75133",
+    "lastName": "Mok",
+    "firstName": "Andrew Kum-Charm",
+    "city": "Montréal",
+    "specialty": "Endocrinologie gynécologique de la reproduction et de l’infertilité, Obstétrique et gynécologie",
+    "specialtyEn": "Gynecologic Reproductive Endocrinology and Infertility, Obstetrics and Gynecology",
+    "memberSince": 1975,
+    "specialtyYear": 2016,
+    "statusText": "Inscrit - Actif (le droit d'exercer de ce membre est limité)",
+    "sanctions": [
+      {
+        "type": "limitation",
+        "label": "LIMITATION D'EXERCICE (2026-11-27)",
+        "date": "2026-11-27",
+        "active": true,
+        "reason": "Le médecin s’est engagé à ne pratiquer aucune intervention nécessitant l’usage de dispositifs médicaux critiques et semi-critiques, sauf s’ils sont jetables et à usage unique.\n\nLe 27 novembre 2026"
+      }
+    ],
+    "caseCount": 1,
+    "rulingLinks": [],
+    "deceased": false,
+    "primaryType": "limitation",
+    "statusKind": "restricted",
+    "sanctionYears": [
+      2026
+    ],
+    "specialties": [
+      "Endocrinologie gynécologique de la reproduction et de l’infertilité",
+      "Obstétrique et gynécologie"
+    ],
+    "notices": [
+      {
+        "type": "limitation",
+        "date": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "number": "82046",
+    "lastName": "Kassab",
+    "firstName": "François",
+    "city": "Saint-Jean-sur-Richelieu",
+    "specialty": "Médecine de famille",
+    "specialtyEn": "Family Medicine",
+    "memberSince": 1982,
+    "specialtyYear": 2010,
+    "statusText": "Inscrit - Actif (le droit d'exercer de ce membre est limité)",
+    "sanctions": [
+      {
+        "type": "limitation",
+        "label": "LIMITATION D'EXERCICE (2026-11-27)",
+        "date": "2026-11-27",
+        "active": true,
+        "reason": "Le médecin sera accompagné par une tierce personne adulte de sexe féminin pour les examens physiques de patientes de sexe féminin.\n\nLe 27 novembre 2026"
+      }
+    ],
+    "caseCount": 1,
+    "rulingLinks": [],
+    "deceased": false,
+    "primaryType": "limitation",
+    "statusKind": "restricted",
+    "sanctionYears": [
+      2026
+    ],
+    "specialties": [
+      "Médecine de famille"
+    ],
+    "notices": [
+      {
+        "type": "limitation",
+        "date": "2026-11-27"
       }
     ]
   }
