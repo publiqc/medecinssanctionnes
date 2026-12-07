@@ -5355,13 +5355,13 @@
     "specialtyEn": "Family Medicine",
     "memberSince": 1970,
     "specialtyYear": 2010,
-    "statusText": "Inscrit - Actif",
+    "statusText": "Inscrit - Inactif",
     "sanctions": [
       {
         "type": "commitment",
         "label": "CESSATION D'EXERCICE",
         "date": "2026-06-08",
-        "active": true,
+        "active": false,
         "reason": "Le médecin cessera l’exercice de la médecine au plus tard le 1er décembre 2026.\n\nLe 08 juin 2026"
       }
     ],
@@ -5369,7 +5369,7 @@
     "rulingLinks": [],
     "deceased": false,
     "primaryType": "commitment",
-    "statusKind": "restricted",
+    "statusKind": "past",
     "sanctionYears": [
       2026
     ],
@@ -30534,18 +30534,18 @@
     "number": "03341",
     "lastName": "Lafontaine",
     "firstName": "Isabelle",
-    "city": "Salaberry-de-Valleyfield",
+    "city": "Québec",
     "specialty": "Médecine nucléaire",
     "specialtyEn": "Nuclear Medicine",
     "memberSince": 2003,
     "specialtyYear": 2003,
-    "statusText": "Radié depuis le 2026-10-01",
+    "statusText": "Inscrit - Actif (le droit d'exercer de ce membre est limité)",
     "sanctions": [
       {
         "type": "radiation",
         "label": "RADIATION (2026-10-01)",
         "date": "2026-10-01",
-        "active": true,
+        "active": false,
         "durationText": "2 mois",
         "endDate": "2026-12-01",
         "endDerived": true,
@@ -30555,7 +30555,7 @@
         "type": "limitation",
         "label": "LIMITATION D'EXERCICE (2026-07-15)",
         "date": "2026-07-15",
-        "active": false,
+        "active": true,
         "reason": "L'exercice de ce médecin est limité aux seuls actes nécessaires à la réalisation d’une activité de perfectionnement visant à évaluer ses compétences.\n\nLe 15 juillet 2026"
       }
     ],
@@ -30563,7 +30563,8 @@
     "rulingLinks": [],
     "deceased": false,
     "primaryType": "radiation",
-    "statusKind": "radiated",
+    "statusKind": "restricted",
+    "formerlyStruckOff": true,
     "sanctionYears": [
       2026
     ],
@@ -32926,6 +32927,62 @@
           "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-12-00765%20Walif%20Chbeir_0___date",
           "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-12-00765%20&id=Chbeir"
         ]
+      }
+    ]
+  },
+  {
+    "number": "07292",
+    "lastName": "Petrecca",
+    "firstName": "Kevin",
+    "city": "Montréal",
+    "specialty": "Neurochirurgie",
+    "specialtyEn": "Neurosurgery",
+    "memberSince": 2007,
+    "specialtyYear": 2007,
+    "statusText": "Radié depuis le 2026-12-03",
+    "sanctions": [
+      {
+        "type": "radiation",
+        "label": "RADIATION (2026-12-03)",
+        "date": "2026-12-03",
+        "active": true,
+        "durationText": "3 mois",
+        "endDate": "2027-03-03",
+        "endDerived": true,
+        "reason": "AVIS est donné, par les présentes, que le Dr Kevin Petrecca (permis 07292), exerçant la profession de médecin (neurochirurgie) à Montréal (Québec), a plaidé coupable devant le conseil de discipline du Collège des médecins du Québec des infractions qui lui étaient reprochées :\n\n-d’avoir négligé de reconnaître comme diagnostic probable un abcès cérébral chez le patient, lors de son interprétation de l’IRM cérébrale effectuée le 1er septembre 2020 (chef 1).\n\n-d’avoir négligé, le 1er septembre 2020, de garder son patient hospitalisé et de discuter de l’IRM avec le radiologiste alors que celui-ci avait envisagé la possibilité d’un diagnostic d’abcès cérébral lors de son interprétation de l’imagerie médicale compte tenu de l’importance des risques, des conséquences et de l’urgence que signifiait une telle possibilité diagnostique (chef 2).\n\n-d’avoir permis à un résident, le ou vers le 3 septembre 2020, vers 6h30/7h30, de procéder à une intervention inutile et non indiquée, soit une dérivation ventriculaire externe (chef 3).\n\n-d’avoir procédé, le ou vers le 3 septembre 2020, vers 9h, en salle d’opération, à une chirurgie inutile et non indiquée, pour une ponction d’abcès (chef 4).\n\nLe 28 octobre 2026, le conseil de discipline a imposé au Dr Petrecca une période de radiation temporaire totalisant 3 mois sur chacun des quatre chefs de la plainte modifiée. Ces périodes de radiation temporaire doivent être purgées concurremment.\n\nLe Dr Petrecca est donc radié du tableau de l’ordre pour une période de 3 mois à compter du 3 décembre 2026.\n\nLe présent avis est donné en vertu des articles 156 et 180 du Code des professions.\n\nLe 03 décembre 2026\nLinda Bélanger, Avocate\nSecrétaire du conseil de discipline"
+      }
+    ],
+    "caseCount": 1,
+    "rulingLinks": [],
+    "deceased": false,
+    "primaryType": "radiation",
+    "statusKind": "radiated",
+    "sanctionYears": [
+      2026
+    ],
+    "specialties": [
+      "Neurochirurgie"
+    ],
+    "decisions": [
+      {
+        "case": "24-2025-01223",
+        "date": "2026-10-28",
+        "result": "Plainte accueillie",
+        "precision": "Décision sur culpabilité et sanction",
+        "documentId": 518,
+        "hasText": true,
+        "publicationBan": true,
+        "charges": "Chef 1 : En négligeant de reconnaître comme diagnostic probable un abcès cérébral chez septembre 2020, contrairement aux articles 46 et 47 du Code de déontologie des médecins (RLRQ c M￾1 RLRQ, c. C-26. 59.2 du Code des professions (RLRQ c C-26); Chef 2 : Le 1er septembre 2020, en négligeant de garder son patient hospitalisé et de -ci avait envisagé la possibilité compte tenu de signifiait une telle possibilité diagnostique, contrairement aux articles 46 et 47 du Code de déontologie des médecins (RLRQ c M-9, r 17) et commettant des actes 59.2 du Code des professions (RLRQ c C-26); Chef 3 : Le ou vers le 3 septembre 2020, vers 6h30/7h30, en permettant à un résident de procéder à une intervention inutile et non indiquée, soit une dérivation ventriculaire 47 du Code de déontologie des médecins (RLRQ c M- 59.2 du Code des professions RLRQ c C-26); Chef 4 : Le ou vers le 3 47 du Code de déontologie des médecins (RLRQ c M-9, r 17) et 59.2 du Code des professions (RLRQ c C-26).",
+        "disposition": "IMPOSE 1, une période de radiation de trois mois. IMPOSE 2, une période de radiation de trois mois. IMPOSE 3, une période de radiation de trois mois. IMPOSE 4, une période de radiation de trois mois.",
+        "dispositionKinds": [
+          "radiation"
+        ]
+      }
+    ],
+    "notices": [
+      {
+        "type": "radiation",
+        "date": "2026-12-03"
       }
     ]
   },
@@ -36865,7 +36922,7 @@
         "label": "LIMITATION D'EXERCICE (2026-11-27)",
         "date": "2026-11-27",
         "active": true,
-        "reason": "Le médecin s’est engagé à ne pratiquer aucune intervention nécessitant l’usage de dispositifs médicaux critiques et semi-critiques, sauf s’ils sont jetables et à usage unique.\n\nLe 27 novembre 2026"
+        "reason": "Le médecin s’est engagé à ne pratiquer en cabinet aucune intervention nécessitant l’usage de dispositifs médicaux critiques et semi-critiques, sauf s’ils sont jetables et à usage unique.\n\nLe 27 novembre 2026"
       }
     ],
     "caseCount": 1,
