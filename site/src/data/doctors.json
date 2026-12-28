@@ -614,7 +614,20 @@
       }
     ],
     "caseCount": 1,
-    "rulingLinks": [],
+    "rulingLinks": [
+      {
+        "case": "24-94-00342",
+        "date": "1996-03-06",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-94-00342%20Philippe%20Moreault_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-94-00342",
+        "date": "1996-03-06",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-94-00342%20&id=Moreault",
+        "source": "CanLII"
+      }
+    ],
     "deceased": false,
     "primaryType": "radiation",
     "statusKind": "radiated",
@@ -623,6 +636,17 @@
     ],
     "specialties": [
       "Psychiatrie"
+    ],
+    "decisions": [
+      {
+        "case": "24-94-00342",
+        "date": "1996-03-06",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-94-00342%20Philippe%20Moreault_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-94-00342%20&id=Moreault"
+        ]
+      }
     ]
   },
   {
@@ -4149,8 +4173,21 @@
         "reason": "AVIS est donné que le docteur Eamon H. ACHONG (68-081) psychgiatre, 11743 24th Street, apt. 103, Maple Ridge, Colombie-Britanique, a été trouvé coupable le 27 mars 1995, par le Comité de discipline, d'avoir eu des relations sexuelles avec une patiente au cours de la période de janvier 1982 à juin 1985.\n\nLe 25 octobre 1995, le Comité de discipline radiait le docteur Eamon H. Achong pour une période de cinq (5) ans, à compter du 2 décembre 1995, imposait une amende de 1000,00$ et les déboursés encourus. De plus, le Comité limitait de façon permanente son droit d'exercice à une pratique de la psychiatrie en institution n'impliquant pas de relation psychothérapeutique durable mais pouvant comporter des activités de recherche.\n\nCet avis est donné conformément à l'article 156 du Code des professions.\n\nMontréal, le 2 décembre 1995\nJocelyne Neveu-Gaudreau\nSecrétaire du Comité de discipline"
       }
     ],
-    "caseCount": 2,
-    "rulingLinks": [],
+    "caseCount": 1,
+    "rulingLinks": [
+      {
+        "case": "24-94-00347",
+        "date": "1996-02-07",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-94-00347%20Eamon H.%20Achong_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-94-00347",
+        "date": "1996-02-07",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-94-00347%20&id=Achong",
+        "source": "CanLII"
+      }
+    ],
     "deceased": false,
     "primaryType": "radiation",
     "statusKind": "radiated",
@@ -4159,6 +4196,17 @@
     ],
     "specialties": [
       "Psychiatrie"
+    ],
+    "decisions": [
+      {
+        "case": "24-94-00347",
+        "date": "1996-02-07",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-94-00347%20Eamon H.%20Achong_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-94-00347%20&id=Achong"
+        ]
+      }
     ]
   },
   {
@@ -10882,12 +10930,19 @@
       {
         "type": "commitment",
         "label": "CESSATION D'EXERCICE",
-        "date": "2026-05-29",
+        "date": "2026-12-15",
         "active": true,
+        "reason": "Le médecin cessera d'exercer la médecine au plus tard le 31 mars 2027.\n\nLe 15 décembre 2026"
+      },
+      {
+        "type": "commitment",
+        "label": "CESSATION D'EXERCICE",
+        "date": "2026-05-29",
+        "active": false,
         "reason": "Le médecin cessera l’exercice de la médecine au plus tard le 31 décembre 2026.\n\nLe 29 mai 2026"
       }
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "rulingLinks": [],
     "deceased": false,
     "primaryType": "commitment",
@@ -15008,7 +15063,7 @@
         "active": true
       }
     ],
-    "caseCount": 2,
+    "caseCount": 1,
     "rulingLinks": [],
     "deceased": false,
     "primaryType": "limitation",
@@ -15018,6 +15073,18 @@
     ],
     "specialties": [
       "Chirurgie générale"
+    ],
+    "decisions": [
+      {
+        "case": "24-2023-01161",
+        "date": "2024-02-09",
+        "result": "Plainte accueillie",
+        "precision": "Décision sur culpabilité et sanction",
+        "documentId": 346,
+        "hasText": true,
+        "publicationBan": true,
+        "charges": "Je, soussigné, Dr Jean Pelletier, médecin, agissant en ma qualité de syndic adjoint du Collège des médecins du Québec, ayant mon domicile professionnel au 3500-1250, boul. René-Lévesque Ouest à Montréal, affirme solennellement : Que je suis raisonnablement informé, ai raison de croire et crois véritablement que le Dr Issie S. Weissglas (79630), un professionnel membre du Collège des médecins du Québec, exerçant sa profession à Montréal, a commis des actes dérogatoires à l’égard de feu monsieur A. (D.D.N. : 1947-XX-XX) : 1. Au cours de la période du mois de mai 2018 au mois d’avril 2019, en faisant défaut d’élaborer son diagnostic avec la plus grande attention, en négligeant de procéder à une investigation plus attentive et plus approfondie auprès de ce patient qui présentait une masse sus-pubienne, contrairement à l’article 46 du Code de déontologie des médecins ; Vu ce qui précède, je porte la présente plainte contre l’Intimé, Dr Issie S. Weissglas, médecin, devant le Conseil de discipline du Collège des médecins du Québec. [Transcription textuelle sauf pour anonymisation]"
+      }
     ]
   },
   {
@@ -15809,8 +15876,45 @@
         "reason": "En conformité avec les articles 180 et 180.2 du Code des professions, avis est donné que le Dr Marc Bissonnette (80-432), spécialiste en chirurgie plastique, 6865, rue Sherbrooke Est, Montréal (Québec), a été trouvé coupable le 11 avril 1995, par le Comité de discipline, des accusations suivantes : omission de posséder les ressources nécessaires et d'être assisté lors d'une neuroleptanalgésie et agression sexuelle d'une patiente alors qu'elle était insconsciente, le tout survenu le 6 juillet 1993.\n\nLe 24 mai 1995, le Comité de discipline lui a imposé la sanction suivante : une radiation totalisant une durée de deux ans et une amende de 6 000 $. De plus, le comité a limité de façon permanente son droit d'exercice à une pratique de la chirurgie en milieu hospitalier seulement lorsque cette chirurgie implique que le patient ou la patiente doit être sous sédation entraînant une perte de conscience.\n\nL'intimé et le plaignant ayant porté cette cause en appel, le Tribunal des professions a rendu jugement le 20 juin dernier et maintenu le verdict de culpabilité concernant les trois chefs d'accusation. Il a modifié la sanction imposée initialement par le Comité de discipline de la façon suivante : il a annulé l'amende de 6 000 $ et a porté à cinq ans la durée totale de la radiation en tenant compte toutefois de la radiation provisoire qui fut d'une durée d'environ 20 mois et a suspendu le droit d'exercice du Dr Marc Bissonnette pour une période de 40 mois à compter du 22 juin 1996. De plus, il lui a imposé tous les frais encourus dans cette cause. Il a également maintenu la limitation permanente du droit d'exercice.\n\nMontréal, le 22 juin 1996"
       }
     ],
-    "caseCount": 4,
-    "rulingLinks": [],
+    "caseCount": 3,
+    "rulingLinks": [
+      {
+        "case": "24-05-00604",
+        "date": "2010-02-22",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-05-00604%20Marc%20Bissonnette_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-05-00604",
+        "date": "2010-02-22",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-05-00604%20&id=Bissonnette",
+        "source": "CanLII"
+      },
+      {
+        "case": "24-04-00588",
+        "date": "2009-04-16",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-04-00588%20Marc%20Bissonnette_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-04-00588",
+        "date": "2009-04-16",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-04-00588%20&id=Bissonnette",
+        "source": "CanLII"
+      },
+      {
+        "case": "24-93-00322",
+        "date": "1998-11-13",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-93-00322%20Marc%20Bissonnette_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-93-00322",
+        "date": "1998-11-13",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-93-00322%20&id=Bissonnette",
+        "source": "CanLII"
+      }
+    ],
     "deceased": false,
     "primaryType": "radiation",
     "statusKind": "radiated",
@@ -15822,6 +15926,35 @@
     ],
     "specialties": [
       "Chirurgie plastique"
+    ],
+    "decisions": [
+      {
+        "case": "24-05-00604",
+        "date": "2010-02-22",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-05-00604%20Marc%20Bissonnette_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-05-00604%20&id=Bissonnette"
+        ]
+      },
+      {
+        "case": "24-04-00588",
+        "date": "2009-04-16",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-04-00588%20Marc%20Bissonnette_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-04-00588%20&id=Bissonnette"
+        ]
+      },
+      {
+        "case": "24-93-00322",
+        "date": "1998-11-13",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-93-00322%20Marc%20Bissonnette_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-93-00322%20&id=Bissonnette"
+        ]
+      }
     ]
   },
   {
@@ -16927,17 +17060,119 @@
         "active": true
       }
     ],
-    "caseCount": 2,
-    "rulingLinks": [],
+    "caseCount": 6,
+    "rulingLinks": [
+      {
+        "case": "24-14-00857",
+        "date": "2017-05-04",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-14-00857%20Pierre%20Courchesne_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-14-00857",
+        "date": "2017-05-04",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-14-00857%20&id=Courchesne",
+        "source": "CanLII"
+      },
+      {
+        "case": "24-02-00561",
+        "date": "2003-12-18",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-02-00561%20Pierre%20Courchesne_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-02-00561",
+        "date": "2003-12-18",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-02-00561%20&id=Courchesne",
+        "source": "CanLII"
+      },
+      {
+        "case": "24-03-00570",
+        "date": "2003-12-18",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-03-00570%20Pierre%20Courchesne_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-03-00570",
+        "date": "2003-12-18",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-03-00570%20&id=Courchesne",
+        "source": "CanLII"
+      },
+      {
+        "case": "24-00-00509",
+        "date": "2001-08-29",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-00-00509%20Pierre%20Courchesne_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-00-00509",
+        "date": "2001-08-29",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-00-00509%20&id=Courchesne",
+        "source": "CanLII"
+      }
+    ],
     "deceased": false,
     "primaryType": "limitation",
     "statusKind": "restricted",
+    "formerlyStruckOff": true,
     "sanctionYears": [
       2020,
       2003
     ],
     "specialties": [
       "Médecine de famille"
+    ],
+    "decisions": [
+      {
+        "case": "24-2019-01060",
+        "date": "2025-05-26",
+        "result": "Plainte accueillie",
+        "precision": "Jugement de la Cour supérieure",
+        "documentId": 302,
+        "hasText": true,
+        "charges": "1. Le ou vers le 19 juillet 2017, en prescrivant prématurément, intempestivement, contrairement aux données de la science médicale, et sans qu’il ne soit médicalement nécessaire, un examen d’imagerie médical poussé, inapproprié et non recommandé à ce stade de l’investigation, soit une tomodensitométrie cardiaque, contrevenant ainsi aux articles 44, 46, 47 et 50 du Code de déontologie des médecins (RLRQ, c. M-9, r. 17). 2. Entre le 18 juillet 2017 et le 4 janvier 2018, en laissant un message sur la boîte vocale du cellulaire de la fille du patient, madame [C.], mentionnant l’état de santé de celui-ci et ce, sans avoir préalablement obtenu son autorisation, omettant de respecter les règles et principes de confidentialité rattachés à la profession, contrevenant ainsi à l’article 20 du Code de déontologie des médecins (RLRQ, c. M-9, r. 17) et aux articles 59.2 et 60.4 du Code des professions (RLRQ c. C-26). [Transcription textuelle, sauf anonymisation]",
+        "disposition": "IMPOSE à l’intimé une période de radiation temporaire de 8 mois ainsi qu’une amende de 7 000 $. IMPOSE à l’intimé une période de radiation temporaire de 6 mois.",
+        "dispositionKinds": [
+          "radiation",
+          "fine"
+        ]
+      },
+      {
+        "case": "24-14-00857",
+        "date": "2017-05-04",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-14-00857%20Pierre%20Courchesne_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-14-00857%20&id=Courchesne"
+        ]
+      },
+      {
+        "case": "24-02-00561",
+        "date": "2003-12-18",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-02-00561%20Pierre%20Courchesne_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-02-00561%20&id=Courchesne"
+        ]
+      },
+      {
+        "case": "24-03-00570",
+        "date": "2003-12-18",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-03-00570%20Pierre%20Courchesne_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-03-00570%20&id=Courchesne"
+        ]
+      },
+      {
+        "case": "24-00-00509",
+        "date": "2001-08-29",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-00-00509%20Pierre%20Courchesne_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-00-00509%20&id=Courchesne"
+        ]
+      }
     ]
   },
   {
@@ -22497,6 +22732,22 @@
     "specialties": [
       "Chirurgie orthopédique"
     ],
+    "decisions": [
+      {
+        "case": "24-2026-01232",
+        "date": "2026-11-18",
+        "result": "Plainte accueillie",
+        "precision": "Décision sur culpabilité et sanction",
+        "documentId": 522,
+        "hasText": true,
+        "charges": "1. À Montréal, depuis le mois de septembre 2025 jusqu’au 18 janvier 2026, en négligeant de respecter ses obligations envers le Dr Nicolas Raymond, syndic adjoint, dans l’exercice de ses fonctions, qui lui a adressé des demandes afin d’obtenir sa version des faits et ses commentaires relativement à une demande d’enquête, en ne s’assurant pas d’être joignable à son adresse de correspondance avec le Collège des médecins du Québec, négligeant de répondre à ses correspondances et rappels, malgré un entretien téléphonique avec une adjointe de la Direction des enquêtes à cet effet le 6 octobre 2025, et malgré la demande qui lui a été signifiée personnellement le 8 décembre 2025, contrevenant ainsi aux articles 116 et 120 du Code de déontologie des médecins, ainsi qu’à l’article 59.2 du Code des professions; 2. Au cours de la période allant de l’année 2021 au mois de novembre 2025 au Centre Hospitalier de l’Université de Montréal, en négligeant de rédiger ou de dicter plus ou près de deux cents (200) protocoles opératoires dans les délais requis, allant à l’encontre des normes et des standards de pratique en matière de dictée de protocoles opératoires, tel qu’il appert de l’annexe I jointe à la 1 RLRQ, c. C-26. 2 RLRQ, c. M-9, r. 17. 3 RLRQ, c. M-9 r. 20.3. 4 RLRQ, c. M-9, r. 20.3.1. présente plainte, identifiant les dossiers hospitaliers et les interventions chirurgicales concernées, allant ainsi à l’encontre de l’article 47 du Code de déontologie des médecins, de l’article 6 (8) du Règlement sur les dossiers, les lieux d’exercice et la cessation d’exercice d’un médecin (en vigueur jusqu’au 11 juillet 2024), l’article 5 (13) du Règlement sur les dossiers cliniques, les lieux d’exercice et la cessation d’exercice, ainsi qu’à l’article 59.2 du Code des professions.",
+        "disposition": "IMPOSE à l’intimé sur le chef 1 une période de radiation de six (6) semaines. IMPOSE à l’intimé sur le chef 2 une amende de 7 500 $.",
+        "dispositionKinds": [
+          "radiation",
+          "fine"
+        ]
+      }
+    ],
     "notices": [
       {
         "type": "radiation",
@@ -22594,8 +22845,33 @@
         "reason": "Le médecin s’engage à ne plus prendre en charge de nouvelles patientes pour l’investigation, le traitement et le suivi de pathologie du sein. S’engage à référer à un collègue, pour investigation, traitement et suivi de pathologie du sein, les patientes pour lesquelles il a été consulté lorsqu’il était de garde.\n\nMontréal, le 20 avril 2017\nDirection des enquêtes\nSyndic"
       }
     ],
-    "caseCount": 1,
-    "rulingLinks": [],
+    "caseCount": 2,
+    "rulingLinks": [
+      {
+        "case": "24-16-00910",
+        "date": "2017-07-26",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-16-00910%20Sylvain%20Des Groseilliers_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-16-00910",
+        "date": "2017-07-26",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-16-00910%20&id=Des Groseilliers",
+        "source": "CanLII"
+      },
+      {
+        "case": "24-12-00766",
+        "date": "2014-08-04",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-12-00766%20Sylvain%20Des Groseilliers_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-12-00766",
+        "date": "2014-08-04",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-12-00766%20&id=Des Groseilliers",
+        "source": "CanLII"
+      }
+    ],
     "deceased": false,
     "primaryType": "limitation",
     "statusKind": "restricted",
@@ -22604,6 +22880,17 @@
     ],
     "specialties": [
       "Chirurgie générale"
+    ],
+    "decisions": [
+      {
+        "case": "24-16-00910",
+        "date": "2017-07-26",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-16-00910%20Sylvain%20Des Groseilliers_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-16-00910%20&id=Des Groseilliers"
+        ]
+      }
     ]
   },
   {
@@ -25409,8 +25696,45 @@
         "reason": "AVIS est par les présentes donné que le Dr Serge Grégoire (93100) exerçant la profession de médecin à Baie Comeau (Québec), a plaidé coupable devant le Comité de discipline du Collège des médecins du Québec des infractions qui lui étaient reprochées soit :\n\n- d’avoir fait défaut de 1997 à 2001, de ne pas avoir eu une conduite irréprochable en posant des gestes de natures sexuelles qui ont progressé jusqu’en des relations sexuelles complètes sur une patiente (chef 1);\n\n- d’avoir fait défaut entre février et juillet 2000, de ne pas avoir eu une conduite irréprochable envers une patiente en lui tenant des propos à caractère sexuel, déplacés et inconvenants (chef 2);\n\n- d’avoir fait défaut en 1996, de ne pas avoir eu une conduite irréprochable envers une patiente en posant sur elle des gestes abusifs à caractère sexuel et en lui tenant des propos abusifs à caractère sexuel (chef 3);\n\n- d’avoir fait défaut en août 2003, de ne pas avoir eu une conduite irréprochable envers une patiente en la harcelant, lui adressant des propositions inconvenantes et déplacées de façon insistante et répétitive (chef 4);\n\n- d’avoir entre 2001 et 2003, prescrit intempestivement et contrairement aux données de la science médicale actuelle du « Dilaudid », et ce, sans l’inscrire au dossier médical de la patiente (chef 5);\n\n- d’avoir de juillet 2002 à mai 2003, prescrit intempestivement et contrairement aux données actuelles de la science médicale une polymédication importante, et ce, sans tenir de dossier médical pour cette patiente (chef 6).\n\nLe 9 juin 2005, le Comité de discipline a imposé au Dr Serge Grégoire une période de radiation de 2 ans du Tableau de l’Ordre pour les chefs 1 et 3, une période de radiation d’un an sur le chef 2 ainsi qu’une période d’un mois pour le chef 4 et une période de 6 mois pour les chefs 5 et 6. Ces périodes de radiation devant être purgées de façon concurrente.\n\nPar ailleurs, le Comité a imposé au Dr Grégoire une limitation permanente de son droit d’exercer des activités professionnelles, formulée de la façon suivante :\n\n- en clinique, l’intimé devra s’assurer de la présence d’une infirmière lors de toute consultation ou de tout acte médical posé sur un patient de sexe féminin;\n\n- en centre hospitalier, l’intimé devra s’assurer de la présence d’une infirmière lors de tout examen des seins ou gynécologique ainsi que lors d’évaluation et/ou suivi de toute problématique en santé mentale de tout patient de sexe féminin.\n\nLa décision du Comité étant exécutoire dès sa communication à l’intimé, le Dr Grégoire est donc radié du Tableau de l’Ordre pour une période de deux ans et son droit d’exercer est limité de façon permanente à compter du 13 juin 2005.\n\nLe présent avis est donné en vertu des articles 156 et 180 du Code des professions.\n\nMontréal, le 13 juin 2005\nMe Christian Gauvin, avocat\nSecrétaire du conseil de discipline"
       }
     ],
-    "caseCount": 2,
-    "rulingLinks": [],
+    "caseCount": 3,
+    "rulingLinks": [
+      {
+        "case": "24-06-00633",
+        "date": "2009-01-28",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-06-00633%20Serge%20Gregoire_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-06-00633",
+        "date": "2009-01-28",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-06-00633%20&id=Gregoire",
+        "source": "CanLII"
+      },
+      {
+        "case": "24-14-00837",
+        "date": "2016-03-31",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-14-00837%20Serge%20Gregoire_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-14-00837",
+        "date": "2016-03-31",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-14-00837%20&id=Gregoire",
+        "source": "CanLII"
+      },
+      {
+        "case": "24-04-00597",
+        "date": "2005-06-09",
+        "url": "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-04-00597%20Serge%20Gregoire_0___date",
+        "source": "SOQUIJ"
+      },
+      {
+        "case": "24-04-00597",
+        "date": "2005-06-09",
+        "url": "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-04-00597%20&id=Gregoire",
+        "source": "CanLII"
+      }
+    ],
     "deceased": false,
     "primaryType": "limitation",
     "statusKind": "restricted",
@@ -25420,6 +25744,40 @@
     ],
     "specialties": [
       "Médecine de famille"
+    ],
+    "decisions": [
+      {
+        "case": "24-06-00633",
+        "date": "2023-03-06",
+        "result": "Plainte accueillie",
+        "precision": "Jugement du Tribunal des professions",
+        "documentId": 234,
+        "hasText": true,
+        "publicationBan": true,
+        "charges": "1. Au cours de l’année 2000, en faisant défaut d’avoir une conduite irréprochable envers une patiente, madame […], née le […], lors de son hospitalisation au Centre hospitalier régional Baie-Comeau, notamment pour une dépression majeure, lui proposant des massages et ayant avec la patiente une relation sexuelle complète sur une table d’examen de l’hôpital, contrevenant ainsi aux articles 2.03.08 du Code de déontologie et 59,1 du Code des professions; 2. En proposant des massages et en ayant une relation complète avec madame […] alors que cette dernière le consultait à la Polyclinique Boréale après son congé de l’hôpital au cours de l’année 2000, contrevenant ainsi aux articles 2.03.08 du Code de déontologie et 59,1 du Code des professions; 3. En invitant à la maison chez lui et en ayant avec madame […] une relation sexuelle complète vers le mois d’août 2001, contrevenant ainsi aux articles 2.03.08 du Code de déontologie et 59,1 du Code des professions; 4. [Retiré] 5. En faisant défaut, au cours de l’année 2002, d’avoir une conduite irréprochable à l’endroit de madame […], née le […], une patiente qui le consultait à sa clinique depuis le mois d’avril 2001, qu’il traitait notamment pour une dépression majeure et à qui il prescrivait entre autres en juin 2002 deux antidépresseurs soit du citalopram 10 mg puis 20 mg par jour et de la trazodone 100 mg au coucher, et un neuroleptique soit de la méthotriprémazine 10 mg à 20 mg au coucher, posant sur elle des gestes abusifs à caractère sexuel, soit à une occasion, après qu’elle lui eût confié ses problèmes sexuels avec son conjoint et alors qu’elle était allongée sur la table d’examen, mettant son pénis dans sa bouche, et à une autre occasion, ayant une relation sexuelle complète non protégée dans la salle d’examen, contrevenant ainsi aux articles 2.03.08 (aujourd’hui 17) du Code de déontologie et 59,1 du Code des professions. [Transcription textuelle4 ]",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-06-00633%20Serge%20Gregoire_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-06-00633%20&id=Gregoire"
+        ]
+      },
+      {
+        "case": "24-14-00837",
+        "date": "2016-03-31",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-14-00837%20Serge%20Gregoire_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-14-00837%20&id=Gregoire"
+        ]
+      },
+      {
+        "case": "24-04-00597",
+        "date": "2005-06-09",
+        "result": "Plainte accueillie",
+        "links": [
+          "http://citoyens.soquij.qc.ca/index.php?type=listemc&recher=0_24-04-00597%20Serge%20Gregoire_0___date",
+          "https://www.canlii.org/fr/#search/type=decision&sort=decisionDateDesc&text=24-04-00597%20&id=Gregoire"
+        ]
+      }
     ]
   },
   {
@@ -25554,12 +25912,19 @@
       {
         "type": "commitment",
         "label": "CESSATION D'EXERCICE",
-        "date": "2026-07-13",
+        "date": "2026-12-16",
         "active": true,
+        "reason": "Le médecin cessera l’exercice de la médecine au plus tard le 31 décembre 2026.\n\nLe 16 décembre 2026"
+      },
+      {
+        "type": "commitment",
+        "label": "CESSATION D'EXERCICE",
+        "date": "2026-07-13",
+        "active": false,
         "reason": "Le médecin cessera l’exercice de la médecine au plus tard le 24 décembre 2026.\n\nLe 13 juillet 2026"
       }
     ],
-    "caseCount": 1,
+    "caseCount": 2,
     "rulingLinks": [],
     "deceased": false,
     "primaryType": "commitment",
@@ -26973,11 +27338,28 @@
     "deceased": false,
     "primaryType": "limitation",
     "statusKind": "restricted",
+    "formerlyStruckOff": true,
     "sanctionYears": [
       2025
     ],
     "specialties": [
       "Médecine de famille"
+    ],
+    "decisions": [
+      {
+        "case": "24-2025-01214",
+        "date": "2026-01-29",
+        "result": "Plainte accueillie",
+        "precision": "Décision sur culpabilité et sanction",
+        "documentId": 469,
+        "hasText": true,
+        "publicationBan": true,
+        "charges": "1. Au cours de la période suivant le 28 septembre 2021 jusque durant l’année 2023, à plus d’une reprise, en n’assurant pas le suivi de Mme [A] (D.D.N. : […]- […]-1953), omettant de prescrire la tomodensitométrie recommandée au rapport de radiographie pulmonaire de sa patiente, contrevenant ainsi à l’article 32 du Code de déontologie des médecins et à l’article 59.2 du Code des professions. [Transcription textuelle, sauf anonymisation] QUESTION EN LITIGE Le Conseil doit-il imposer à l’intimée, sur l’unique chef de la plainte, la sanction et les modalités de celle-ci recommandées conjointement par les parties? Le Conseil conclut par l’affirmative, car la recommandation conjointe n’est pas susceptible de déconsidérer l’administration de la justice ni d’une autre façon contraire à l’intérêt public, et ce, pour les motifs énoncés ci-après. 4 Plainte datée du 21 mai 2025.",
+        "disposition": "IMPOSE à l’intimée une période de radiation de trois mois.",
+        "dispositionKinds": [
+          "radiation"
+        ]
+      }
     ]
   },
   {
@@ -30180,6 +30562,21 @@
     ],
     "decisions": [
       {
+        "case": "24-2025-01226",
+        "date": "2026-12-10",
+        "grounds": "Défaut d'exercer selon la norme reconnue Acte dérogatoire à l’honneur et à la dignité de la profession médicale Non-conformité dans la tenue du dossier médical Falsification de documents, inscription, production ou utilisation de données erronées Facturation déraisonnable ou non justifiée de services non assurés Défaut de procéder à une anamnèse ou à un examen adéquat",
+        "precision": "Décision sur culpabilité et sanction",
+        "precisionStatus": "sanction non exécutoire",
+        "documentId": 528,
+        "hasText": true,
+        "publicationBan": true,
+        "charges": "1. Le ou vers le 26 septembre 2024, à la Clinique Dr Adi Yoskovitch, à Laval, en ne s’assurant pas que ses méthodes de stérilisation de ses instruments respectent les normes reconnues, contrairement à l’article 38 (4°) du Règlement sur les dossiers cliniques, les lieux d’exercice et la cessation d’exercice d’un médecin et contrairement à l’article 59.2 du Code des professions ; 2. [Retiré]; 3. Dans le cas de Mme [A], une patiente qu’il a vue le 6 mars 2023 à la Polyclinique Fabreville à Laval : a. En inscrivant faussement à son dossier médical avoir effectué une nasopharyngoscopie flexible (Flex) auprès de celle-ci, contrevenant à l’article 84 du Code de déontologie des médecins, ainsi qu’à l’article 59.2 du Code des professions ; b. En réclamant des honoraires à la RAMQ pour avoir prétendument effectué une nasopharyngoscopie flexible (Flex) auprès de cette patiente le 6 mars 2023 alors que tel n’était pas le cas, contrairement à l’article 106 du Code de déontologie des médecins et 59.2 du Code des professions ; 4. Dans le cas de M. [B], un patient qu’il a vu le 13 avril 2023 à la Polyclinique Fabreville à Laval : a. En inscrivant faussement à son dossier médical avoir effectué une nasopharyngoscopie flexible (Flex) auprès de celui-ci, contrevenant à l’article 84 du Code de déontologie des médecins, ainsi qu’à l’article 59.2 du Code des professions ; b. En réclamant des honoraires à la RAMQ pour avoir prétendument effectué une nasopharyngoscopie flexible (Flex) auprès de ce patient le 13 avril 2023 alors que tel n’était pas le cas, contrairement à l’article 106 du Code de déontologie des médecins et 59.2 du Code des professions ; 5. Dans le cas de M. [C], un patient qu’il a vu le 27 mars 2023 à la Polyclinique Fabreville à Laval : a. En inscrivant faussement à son dossier médical avoir effectué une nasopharyngoscopie flexible (Flex) auprès de celui-ci, contrevenant à l’article 84 du Code de déontologie des médecins, ainsi qu’à l’article 59.2 du Code des professions ; b. En réclamant des honoraires à la RAMQ pour avoir prétendument effectué une nasopharyngoscopie flexible (Flex) auprès de ce patient le 27 mars 2023 alors que tel n’était pas le cas, contrairement à l’article 106 du Code de déontologie des médecins et 59.2 du Code des professions ; c. En faisant défaut d’élaborer son diagnostic avec la plus grande attention, contrevenant ainsi aux articles 46 et 47 du Code de déontologie des médecins, ainsi qu’à l’article 59.2 du Code des professions ; 6. Dans le cas de [D], un patient qu’il a vu le 9 mai 2023 à la Polyclinique Fabreville à Laval : a. En inscrivant faussement à son dossier médical avoir effectué une nasopharyngoscopie flexible (Flex) auprès de celui-ci, contrevenant à l’article 84 du Code de déontologie des médecins, ainsi qu’à l’article 59.2 du Code des professions ; b. En réclamant des honoraires à la RAMQ pour avoir prétendument effectué une nasopharyngoscopie flexible (Flex) auprès de ce patient le 9 mai 2023 alors que tel n’ét",
+        "disposition": "IMPOSE à l’intimé, une période de radiation de deux mois. IMPOSE à l’intimé sur chacun des paragraphes a) des chefs 3 à 7, une période de radiation de deux semaines. IMPOSE à l’intimé sur chacun des paragraphes b) des chefs 3 à 7, une période de radiation de deux semaines Chef 5 c) [139] IMPOSE à l’intimé, une période de radiation de deux mois. IMPOSE à l’intimé, sur chacun des paragraphes a) à e), une période de radiation de deux semaines.",
+        "dispositionKinds": [
+          "radiation"
+        ]
+      },
+      {
         "case": "24-2024-01196",
         "date": "2026-03-27",
         "grounds": "Organisation ou tenue du cabinet non conforme Défaut d'exercer selon la norme reconnue Acte dérogatoire à l’honneur et à la dignité de la profession médicale",
@@ -31593,6 +31990,22 @@
     "specialties": [
       "Chirurgie colorectale",
       "Chirurgie générale"
+    ],
+    "decisions": [
+      {
+        "case": "24-2026-01234",
+        "date": "2026-07-06",
+        "result": "Plainte accueillie",
+        "precision": "Décision sur culpabilité et sanction",
+        "documentId": 498,
+        "hasText": true,
+        "publicationBan": true,
+        "charges": "1. En négligeant et/ou en faisant défaut d’assurer le suivi médical requis par la condition de santé de son patient à la suite de la réception du rapport de tomodensitométrie abdominale et pelvienne dont il a pris connaissance le ou vers le 15 février 2024, et dans lequel le radiologiste décrivait une opacité arrondie à la base du poumon droit avec des zones périphériques en bande pouvant représenter une atélectasie ou possiblement une masse sous-jacente et recommandant de corréler les résultats avec une tomodensitométrie thoracique élective, laissant plutôt ce rapport sans suite et sans aviser le patient de l’anomalie décelée à l’examen et de la recommandation contenue 1 Pièce I-1. 2 RLRQ, c. C-26. au rapport, contrevenant ainsi aux articles 29, 32 et 47 du Code de déontologie des médecins (R.L.R.Q., c. M-9, r.17).",
+        "disposition": "IMPOSE à l’intimé, sur le chef 1, une période de radiation de deux mois.",
+        "dispositionKinds": [
+          "radiation"
+        ]
+      }
     ],
     "notices": [
       {
@@ -34188,6 +34601,16 @@
     "specialties": [
       "Médecine de famille"
     ],
+    "decisions": [
+      {
+        "case": "24-2026-01241",
+        "date": "2026-09-30",
+        "result": "Plainte accueillie",
+        "precision": "Décision sur culpabilité et sanction",
+        "documentId": 514,
+        "hasText": true
+      }
+    ],
     "notices": [
       {
         "type": "radiation",
@@ -34848,7 +35271,7 @@
     "number": "11735",
     "lastName": "Clerget",
     "firstName": "Lionel",
-    "city": "Saint-Jean-Chrysostome",
+    "city": "Lévis",
     "specialty": "Médecine de famille",
     "specialtyEn": "Family Medicine",
     "memberSince": 2012,
@@ -36537,13 +36960,13 @@
     "specialtyEn": "Cardiology, Internal Medicine",
     "memberSince": 2010,
     "specialtyYear": 2010,
-    "statusText": "Inscrit - Actif (le droit d'exercer de ce membre est limité)",
+    "statusText": "Inscrit - Actif",
     "sanctions": [
       {
         "type": "limitation",
         "label": "LIMITATION D'EXERCICE (2026-11-01)",
         "date": "2026-11-01",
-        "active": true,
+        "active": false,
         "reason": "L’exercice de ce médecin est limité aux seuls actes nécessaires à l’accomplissement d’un stage de perfectionnement en cardiologie ambulatoire.\n\nLe 08 septembre 2026"
       }
     ],
@@ -36551,7 +36974,7 @@
     "rulingLinks": [],
     "deceased": false,
     "primaryType": "limitation",
-    "statusKind": "restricted",
+    "statusKind": "past",
     "sanctionYears": [
       2026
     ],
